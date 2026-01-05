@@ -1,0 +1,32 @@
+{
+  "material-icon-theme.folders.associations": {
+    "infrastructure": "tools",
+    "presentation": "pipe"
+  },
+ "material-icon-theme.folders.customClones":[
+  {
+    "name": "domain",
+    "base": "core",
+    "color": "yellow-700",
+    "lightColor": "yellow-700",
+    "folderNames": ["domain"],
+    "rootFolderNames": ["domain"]
+  }, 
+  {
+    "name": "controller",
+    "base": "controller",
+    "color": "green-700",
+    "lightColor": "green-700",
+    "folderNames": ["controller"],
+    "rootFolderNames": ["controller"]
+  },
+  {
+    "name": "entities",
+    "base": "linux",
+    "color": "red-800",
+    "lightColor": "black-200",
+    "folderNames": ["entities"],
+    "rootFolderNames": ["entities"]
+  } 
+]
+}
